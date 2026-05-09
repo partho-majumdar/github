@@ -1,0 +1,1 @@
+This is inside code1.txt
